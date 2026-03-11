@@ -47,7 +47,7 @@ const CreateRecipe = ({ addRecipe }) => {
       <form onSubmit={handleSubmit}>
 
         <input
-          placeholder="Recipe name"
+          placeholder="Enter recipe name"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />

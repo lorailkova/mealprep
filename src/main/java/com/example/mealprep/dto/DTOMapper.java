@@ -110,6 +110,6 @@ public class DTOMapper {
             recipe.setIngredients(new ArrayList<>());
         }
         recipe.setInstructions(dto.getInstructions());
-        return recipe;   
+        return recipe;
     }
 }
